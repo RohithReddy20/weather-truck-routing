@@ -225,3 +225,13 @@ def test_malformed_json_uses_error_shape(client):
 def test_method_not_allowed_uses_error_shape(client):
     res = client.get("/api/routes/analyze/")
     assert res.status_code == 405 and "error" in res.json()
+
+
+def test_unknown_api_path_is_json_404(client):
+    res = client.get("/api/does-not-exist/")
+    assert res.status_code == 404 and res.json() == {"error": "Not found."}
+
+
+def test_missing_trailing_slash_redirects_not_404(client):
+    res = client.get("/api/health")
+    assert res.status_code == 301 and res["Location"].endswith("/api/health/")

@@ -6,6 +6,9 @@ checkpoint's ETA**, applies wind/rain/snow thresholds with load-weight escalatio
 checkpoint by the miles it represents, and ranks the routes with a strict, explainable sort.
 A 0–48 h corridor weather heatmap scrubs and plays back at 60 FPS without extra API calls.
 
+**Live app:** https://weather-truck-routing-six.vercel.app (Vercel, frontend and API on one domain; API health at
+[`/api/health/`](https://weather-truck-routing-six.vercel.app/api/health/)).
+
 ```
 backend/   Django 5.2 + DRF API (Python 3.12)        frontend/   React 19 + TypeScript + Vite + Tailwind 4 + MapLibre GL
 ```
@@ -200,7 +203,7 @@ snowfall, batching/caching/retries, three-distinct-route generation, and the API
 
 ## Deployment
 
-**Vercel (live).** Root `vercel.json` uses [Vercel Services](https://vercel.com/docs/services) (Beta) to ship both apps
+**Vercel (live at https://weather-truck-routing-six.vercel.app).** Root `vercel.json` uses [Vercel Services](https://vercel.com/docs/services) (Beta) to ship both apps
 as one project on one domain:
 
 - `frontend` (`root: frontend`, Vite): static SPA with a service-scoped `/(.*) -> /index.html` fallback. Built assets are
@@ -213,6 +216,7 @@ as one project on one domain:
 On Vercel (`VERCEL` is set), settings add `VERCEL_URL`, `VERCEL_BRANCH_URL`, `VERCEL_PROJECT_PRODUCTION_URL` and
 `.vercel.app` to `ALLOWED_HOSTS`. `SECURE_PROXY_SSL_HEADER` trusts the proxy's `X-Forwarded-Proto`. Django's own HTTPS
 redirect is off there because Vercel's edge already redirects HTTP to HTTPS (no double handling, no loops).
+Unknown `/api/` paths return a JSON 404, and hashed `/assets/*` files are cached as immutable.
 `.vercelignore` keeps `.venv`, `node_modules`, caches and `frontend/dist` out of uploads.
 
 ```bash

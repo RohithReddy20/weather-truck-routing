@@ -4,7 +4,8 @@ import logging
 from pathlib import Path
 
 from django.conf import settings
-from django.http import FileResponse, Http404, HttpRequest
+from django.http import FileResponse, Http404, HttpRequest, JsonResponse
+from django.views import defaults
 from rest_framework.request import Request
 from rest_framework.response import Response
 from rest_framework.views import APIView
@@ -79,3 +80,17 @@ def spa_index(request: HttpRequest):
     response = FileResponse(index.open("rb"), content_type="text/html")
     response["Cache-Control"] = "no-cache"
     return response
+
+
+def not_found(request: HttpRequest, exception=None):
+    """``handler404``: API clients get the JSON error shape; other paths keep Django's page."""
+    if request.path.startswith("/api/"):
+        return JsonResponse({"error": "Not found."}, status=404)
+    return defaults.page_not_found(request, exception)
+
+
+def server_error(request: HttpRequest):
+    """``handler500``: API clients get the JSON error shape; other paths keep Django's page."""
+    if request.path.startswith("/api/"):
+        return JsonResponse({"error": "Unexpected server error."}, status=500)
+    return defaults.server_error(request)
