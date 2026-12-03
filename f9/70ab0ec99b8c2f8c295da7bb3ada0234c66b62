@@ -1,0 +1,234 @@
+backend/routing/clients/osrm.py
+  s_5a851b7355b51f::t_71e67d95763ed2 22,37-38,41,207-219
+  s_5a851b7355b51f::t_13220c8cddd94d 46,193,227,252
+  s_5a851b7355b51f::t_95e8d0e879b09c 39,200-202
+  s_5a851b7355b51f::t_2c7f37a592c970 135-136
+  s_5a851b7355b51f::t_c45d1c24e917be 1-21,23-34,36,40,42-45,47-134,137-192,194-199,203-206,220-226,228-251,253-258
+  s_5a851b7355b51f::t_2cbce90c9c67fa 35
+frontend/src/api/client.ts
+  s_5a851b7355b51f::t_abc77d6e8dd292 1-42,44-48
+  s_5a851b7355b51f::t_6565401e4909a3 43
+backend/config/settings.py
+  s_5a851b7355b51f::t_95e8d0e879b09c 78
+  s_5a851b7355b51f::t_18170e2eb223c7 84
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 6-7,10,20,88,93,96-98
+  s_5a851b7355b51f::t_71e67d95763ed2 32
+  s_5a851b7355b51f::t_b2bd7fc18b2ccd 1-5,8-9,11-19,21-31,33-60,62-77,79-83,85-87,89-92,94-95,99-108
+  s_5a851b7355b51f::t_2c7f37a592c970 61
+frontend/public/favicon.svg
+  s_5a851b7355b51f::t_c29d172db52cb2 1
+backend/config/env.py
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 1-40
+backend/routing/tests/test_settings.py
+  s_5a851b7355b51f::t_70dd00e983a2df 1-61
+frontend/src/components/RiskBadge.tsx
+  s_5a851b7355b51f::t_6c8b619afee05b 1-22
+render.yaml
+  s_5a851b7355b51f::t_b0bb290be45012 1-23
+frontend/src/components/RiskBar.tsx
+  s_5a851b7355b51f::t_6c8b619afee05b 1-13,19-20,27-49
+  s_5a851b7355b51f::t_6565401e4909a3 14-18,21-26
+frontend/src/components/DispatchPanel.tsx
+  s_5a851b7355b51f::t_e7ef81013fee31 1-26,33-51
+  s_5a851b7355b51f::t_6565401e4909a3 27-32
+build.sh
+  s_5a851b7355b51f::t_b0bb290be45012 1-11
+frontend/src/utils/weatherCodes.ts
+  s_5a851b7355b51f::t_163382de60ca84 1-35
+backend/routing/risk.py
+  s_5a851b7355b51f::t_c717d9bc779229 336-339,341,380
+  s_5a851b7355b51f::t_95e8d0e879b09c 403
+  s_5a851b7355b51f::t_f0b63a50123c6d 1-324,327-335,340,342-379,381-402,404-410
+  s_5a851b7355b51f::t_e9bf0205fda60d 325-326
+backend/routing/clients/http.py
+  s_5a851b7355b51f::t_cd8986e837cccd 1-23,27,29-43,45-53,58-64,67-77,81-83
+  s_5a851b7355b51f::t_18170e2eb223c7 24-26,28,78-80
+  s_5a851b7355b51f::t_afe925ff913208 65-66
+  s_5a851b7355b51f::t_a59324b8958044 44,54-57
+frontend/src/components/RouteCard.tsx
+  s_5a851b7355b51f::t_e6c60e4af3cf8d 1-35,39-43,45-48,50-77
+  s_5a851b7355b51f::t_6565401e4909a3 36-38
+  s_5a851b7355b51f::t_4c96106f1fd6f9 44,49
+.vercelignore
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 1-15
+README.md
+  s_5a851b7355b51f::t_ed7d8029c8e6e8 203-227
+  s_5a851b7355b51f::t_986b37387bcb77 172
+  s_5a851b7355b51f::t_0b2fdd20d221c0 1-171,173-202,228-241
+frontend/src/utils/route.ts
+  s_5a851b7355b51f::t_163382de60ca84 1-93
+frontend/src/components/RouteShields.tsx
+  s_5a851b7355b51f::t_4c96106f1fd6f9 35,39,99
+  s_5a851b7355b51f::t_6565401e4909a3 50-56,58-62,67-75,92-94
+  s_5a851b7355b51f::t_6c8b619afee05b 1-34,36-38,40-49,57,63-66,76-91,95-98,100-105
+backend/.env.example
+  s_5a851b7355b51f::t_b0bb290be45012 1-8
+backend/routing/serializers.py
+  s_5a851b7355b51f::t_2721f2097300b6 1-81
+backend/routing/tests/test_osrm.py
+  s_5a851b7355b51f::t_65ac9123d91c1f 1-80,82-100
+  s_5a851b7355b51f::t_2c7f37a592c970 81
+  s_5a851b7355b51f::t_d962985218cdd4 101-117
+backend/manage.py
+  s_5a851b7355b51f::t_2721f2097300b6 1-14
+frontend/src/components/MapControls.tsx
+  s_5a851b7355b51f::t_ed49430730625b 1,16,26,28,32,34-40,43-44,55,101,103
+  s_5a851b7355b51f::t_bd77970ffba0cb 2-15,17-25,27,29-31,33,41-42,45-54,91-92,96,99,102,104-115,117,119-120,129-157,160-204
+  s_5a851b7355b51f::t_9cbddbb0c62cdd 116,118,121-128,158-159
+  s_5a851b7355b51f::t_6565401e4909a3 56-90,93-95,97-98,100
+frontend/src/App.tsx
+  s_5a851b7355b51f::t_e7ef81013fee31 1-75,77-114,119-134,142-161
+  s_5a851b7355b51f::t_6565401e4909a3 76,115-118,135-141
+backend/routing/clients/geocoding.py
+  s_5a851b7355b51f::t_afe925ff913208 1-95,97-101,104-106,120-123
+  s_5a851b7355b51f::t_95e8d0e879b09c 96,102-103,107-119
+frontend/src/hooks/useMediaQuery.ts
+  s_5a851b7355b51f::t_e7ef81013fee31 1-13
+frontend/src/utils/format.ts
+  s_5a851b7355b51f::t_163382de60ca84 1-62
+frontend/src/utils/risk.ts
+  s_5a851b7355b51f::t_163382de60ca84 1-74
+frontend/.prettierrc.json
+  s_5a851b7355b51f::t_6565401e4909a3 1-6
+backend/routing/tests/test_geometry.py
+  s_5a851b7355b51f::t_4bea35a90fb4c9 1-173,179
+  s_5a851b7355b51f::t_08d27b676240fc 174-178,180-181
+backend/routing/tests/conftest.py
+  s_5a851b7355b51f::t_89b0b149fd0eb4 1-50
+backend/routing/tests/test_risk.py
+  s_5a851b7355b51f::t_eeb01b2972afcb 1-202,204-211,213-290
+  s_5a851b7355b51f::t_c717d9bc779229 203,212
+frontend/src/main.tsx
+  s_5a851b7355b51f::t_6c8b619afee05b 1-11
+backend/routing/views.py
+  s_5a851b7355b51f::t_95e8d0e879b09c 11,21-28,47,68-70
+  s_5a851b7355b51f::t_2721f2097300b6 1-10,12-20,29-46,48-67,71-81
+backend/routing/tests/test_cache.py
+  s_5a851b7355b51f::t_d962985218cdd4 1-28
+frontend/tsconfig.json
+  s_5a851b7355b51f::t_c29d172db52cb2 1,22
+  s_5a851b7355b51f::t_44628486ca5c13 2-21
+frontend/.env.example
+  s_5a851b7355b51f::t_c29d172db52cb2 1
+backend/.python-version
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 1
+backend/routing/cache.py
+  s_5a851b7355b51f::t_95e8d0e879b09c 33-34,38-42
+  s_5a851b7355b51f::t_d962985218cdd4 36-37
+  s_5a851b7355b51f::t_cd8986e837cccd 1-32,35,43-50
+frontend/src/components/TripForm.tsx
+  s_5a851b7355b51f::t_9df3611b4181dd 1-23,25-62,70-175,177-195,200-210,216-222
+  s_5a851b7355b51f::t_bd77970ffba0cb 24,176
+  s_5a851b7355b51f::t_6565401e4909a3 63-69,196-199,211-215
+backend/routing/apps.py
+  s_5a851b7355b51f::t_2721f2097300b6 1-6
+.gitignore
+  s_5a851b7355b51f::t_b0bb290be45012 1-18
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 19,22-24
+  s_5a851b7355b51f::t_70dd00e983a2df 20-21
+backend/config/wsgi.py
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 8
+  s_5a851b7355b51f::t_2721f2097300b6 1-7
+backend/routing/tests/test_weather.py
+  s_5a851b7355b51f::t_18170e2eb223c7 124-131
+  s_5a851b7355b51f::t_02ac82aad3bb6e 17
+  s_5a851b7355b51f::t_89b0b149fd0eb4 1-16,18-64,66-115,117-123
+  s_5a851b7355b51f::t_d2cf478e8f88e7 65,116
+frontend/src/utils/presets.ts
+  s_5a851b7355b51f::t_163382de60ca84 1-34
+backend/requirements.txt
+  s_5a851b7355b51f::t_92644d099d8440 1-8
+frontend/src/utils/hourStore.ts
+  s_5a851b7355b51f::t_163382de60ca84 1-32
+backend/routing/tests/test_api.py
+  s_5a851b7355b51f::t_65ac9123d91c1f 1-180
+  s_5a851b7355b51f::t_d962985218cdd4 196-227
+  s_5a851b7355b51f::t_18170e2eb223c7 181-195
+backend/routing/urls.py
+  s_5a851b7355b51f::t_2721f2097300b6 1-9
+frontend/index.html
+  s_5a851b7355b51f::t_c29d172db52cb2 1-18
+frontend/src/types/api.ts
+  s_5a851b7355b51f::t_abc77d6e8dd292 1-129
+vercel.json
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 1-18
+frontend/src/hooks/useDebouncedValue.ts
+  s_5a851b7355b51f::t_9df3611b4181dd 1-10
+frontend/src/components/PlaceSearch.tsx
+  s_5a851b7355b51f::t_6565401e4909a3 132-134
+  s_5a851b7355b51f::t_9df3611b4181dd 1-131,135-159
+frontend/src/components/TimelineBar.tsx
+  s_5a851b7355b51f::t_bd77970ffba0cb 1-15,25-88,96,99-111,113-115,121-142
+  s_5a851b7355b51f::t_12939a8882cccc 16-24,89,95,97-98,112
+  s_5a851b7355b51f::t_6565401e4909a3 90-94,116-120
+backend/routing/services.py
+  s_5a851b7355b51f::t_2ed5704d8a770a 1-64,66-92,96-211,215-218,222-232,239,243-275,277-310
+  s_5a851b7355b51f::t_95e8d0e879b09c 65,93-95,212-214,219-221,240-242,276
+  s_5a851b7355b51f::t_18170e2eb223c7 233-238
+backend/routing/tests/fakes.py
+  s_5a851b7355b51f::t_495c1014d50fdb 1-90,94-151
+  s_5a851b7355b51f::t_2c7f37a592c970 91-93
+frontend/vite.config.ts
+  s_5a851b7355b51f::t_c29d172db52cb2 1-22
+frontend/src/components/MapView.tsx
+  s_5a851b7355b51f::t_c17a65e9326473 101-108,369-370,438-442
+  s_5a851b7355b51f::t_9cbddbb0c62cdd 138-139,338
+  s_5a851b7355b51f::t_60dcc50fb5ded7 446-452
+  s_5a851b7355b51f::t_6565401e4909a3 37-46,120-122,157-199,206-214,340-345,358-366
+  s_5a851b7355b51f::t_9c7ce81b3fc122 144
+  s_5a851b7355b51f::t_c6a9c147ac06e4 1,50,387
+  s_5a851b7355b51f::t_bcb040438b573a 2-36,47-49,51-100,109-119,123-137,140-143,145-156,200-205,215-337,339,346-357,367-368,371-386,388-437,443-445,453
+backend/routing/clients/weather.py
+  s_5a851b7355b51f::t_18170e2eb223c7 171-172
+  s_5a851b7355b51f::t_328249693cfa2c 101-102
+  s_5a851b7355b51f::t_95e8d0e879b09c 7,26,38-46,137-143
+  s_5a851b7355b51f::t_bd42a512c33443 1-6,8-25,27-37,47-100,103-136,144-170,173-205
+backend/routing/geometry.py
+  s_5a851b7355b51f::t_13220c8cddd94d 294,306
+  s_5a851b7355b51f::t_9cbddbb0c62cdd 428,433
+  s_5a851b7355b51f::t_8ddb06b01b2cc1 1-293,295-305,307-427,429-432,434-445
+frontend/package.json
+  s_5a851b7355b51f::t_44628486ca5c13 11-12
+  s_5a851b7355b51f::t_cd08f463d3e1b8 6-8
+  s_5a851b7355b51f::t_6565401e4909a3 13-28
+  s_5a851b7355b51f::t_6927dda0dcd116 1-5,9-10,29-33
+Procfile
+  s_5a851b7355b51f::t_b0bb290be45012 1
+backend/config/urls.py
+  s_5a851b7355b51f::t_2721f2097300b6 1-9
+backend/pyproject.toml
+  s_5a851b7355b51f::t_b2bd7fc18b2ccd 1-4,21-26
+  s_5a851b7355b51f::t_bdde6b17a5c7b5 5-20
+frontend/src/index.css
+  s_5a851b7355b51f::t_e7ef81013fee31 118-159,174
+  s_5a851b7355b51f::t_6c8b619afee05b 1-102,106-117,160-173,175-181
+  s_5a851b7355b51f::t_6565401e4909a3 103-105
+frontend/src/components/RecommendationBanner.tsx
+  s_5a851b7355b51f::t_e6c60e4af3cf8d 1-27
+frontend/src/utils/heatmap.ts
+  s_5a851b7355b51f::t_0c8e7dd2686909 1-209,212-213,218,220,223-299
+  s_5a851b7355b51f::t_9cbddbb0c62cdd 210-211,214-217,219,221-222
+frontend/src/components/CheckpointTimeline.tsx
+  s_5a851b7355b51f::t_e6c60e4af3cf8d 1-79,83-85
+  s_5a851b7355b51f::t_6565401e4909a3 80-82
+backend/uv.lock
+  s_5a851b7355b51f::t_174522882b8866 1-275
+frontend/package-lock.json
+  s_5a851b7355b51f::t_fe13adaa7edf70 1-2866
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f970ab0ec99b8c2f8c295da7bb3ada0234c66b62",
+  "prompts": {},
+  "sessions": {
+    "s_5a851b7355b51f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74453a07-c816-4978-93b6-6cd447956703",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
