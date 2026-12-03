@@ -1,0 +1,27 @@
+README.md
+  s_5a851b7355b51f::t_df5b073eb9a14d 9-11,206,219
+backend/config/urls.py
+  s_5a851b7355b51f::t_5f157079cd57c9 5-7
+backend/routing/tests/test_api.py
+  s_5a851b7355b51f::t_5f157079cd57c9 228-237
+backend/routing/views.py
+  s_5a851b7355b51f::t_5f157079cd57c9 7-8,83-96
+vercel.json
+  s_5a851b7355b51f::t_5f157079cd57c9 7-12,20-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d126021bd3570cd91f3eeb5d9eb41aba6a079f7",
+  "prompts": {},
+  "sessions": {
+    "s_5a851b7355b51f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74453a07-c816-4978-93b6-6cd447956703",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
