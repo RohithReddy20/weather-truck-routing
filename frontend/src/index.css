@@ -1,0 +1,181 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Overpass', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-ink: #16202b;
+  --color-ink-2: #47525f;
+  --color-ink-3: #77828e;
+  --color-line: #e1e6eb;
+  --color-wash: #f3f5f7;
+  --color-sign: #0f5c3f;
+  --color-sign-strong: #0a4630;
+  --color-sign-tint: #e6f1ec;
+  --color-shield: #1d4f91;
+  --color-shield-red: #c8102e;
+
+  --color-risk-low: #10b981;
+  --color-risk-moderate: #f59e0b;
+  --color-risk-high: #f97316;
+  --color-risk-severe: #dc2626;
+  --color-risk-no_travel: #a21caf;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: #eef1f3;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: 'tnum' 1;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-sign);
+    outline-offset: 2px;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+@layer components {
+  .panel-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #cfd6dd transparent;
+  }
+  .field-input {
+    @apply h-10 w-full rounded-md border border-line bg-white px-3 text-[15px] text-ink placeholder:text-ink-3 transition-colors outline-none hover:border-[#c7cfd7] focus:border-sign focus:ring-2 focus:ring-sign/15;
+  }
+  .floating {
+    @apply rounded-lg border border-black/5 bg-white/95 shadow-[0_1px_2px_rgba(16,24,32,.06),0_8px_24px_-8px_rgba(16,24,32,.18)] backdrop-blur;
+  }
+}
+
+/* Range inputs: one consistent thumb for opacity + timeline */
+input[type='range'].range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  height: 22px;
+}
+input[type='range'].range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--track, #d5dce3);
+}
+input[type='range'].range::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--track, #d5dce3);
+}
+input[type='range'].range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  margin-top: -7px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--color-ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+input[type='range'].range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--color-ink);
+}
+
+/* MapLibre popup restyle */
+.maplibregl-popup-content {
+  padding: 0 !important;
+  border-radius: 10px !important;
+  box-shadow:
+    0 10px 30px -10px rgba(16, 24, 32, 0.35),
+    0 1px 2px rgba(16, 24, 32, 0.08) !important;
+  font-family: var(--font-sans);
+}
+.maplibregl-popup-close-button {
+  font-size: 18px;
+  padding: 2px 8px;
+  color: var(--color-ink-3);
+}
+.maplibregl-ctrl-attrib {
+  font-family: var(--font-sans);
+  font-size: 11px;
+}
+
+/* Map markers (MapLibre owns `transform` on the element, so animate children) */
+.wtr-pin {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--color-ink);
+  color: #fff;
+  font: 800 13px/1 var(--font-sans);
+  border: 2.5px solid #fff;
+  box-shadow: 0 2px 6px rgba(16, 24, 32, 0.35);
+}
+.wtr-pin span {
+  transform: translateY(1px);
+}
+.wtr-pin-b {
+  background: var(--color-sign);
+}
+.wtr-truck {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: #fff;
+  color: var(--color-ink);
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 0 3px 10px rgba(16, 24, 32, 0.35);
+  z-index: 2;
+}
+.wtr-pulse {
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+}
+.wtr-pulse::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid var(--c, #dc2626);
+  animation: cp-pulse 1.8s ease-out infinite;
+}
+@keyframes cp-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wtr-pulse::after {
+    animation: none;
+    opacity: 0.35;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

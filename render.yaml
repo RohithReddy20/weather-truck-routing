@@ -1,0 +1,23 @@
+# Render Blueprint: one web service runs Django (API + built React SPA via WhiteNoise).
+services:
+  - type: web
+    name: weather-truck-routing
+    runtime: python
+    plan: free
+    buildCommand: ./build.sh
+    startCommand: cd backend && gunicorn config.wsgi:application --bind 0.0.0.0:$PORT --workers 1 --threads 8 --timeout 120
+    healthCheckPath: /api/health/
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: DJANGO_DEBUG
+        value: "false"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      # RENDER_EXTERNAL_HOSTNAME is added to ALLOWED_HOSTS automatically.
+      # Optional overrides:
+      # - key: OSRM_BASE_URL          # self-hosted OSRM for production volume
+      # - key: OPEN_METEO_BASE_URL    # e.g. https://customer-api.open-meteo.com
+      # - key: OPEN_METEO_API_KEY

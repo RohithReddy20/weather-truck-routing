@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+backend/staticfiles/
+*.sqlite3
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/node_modules/.tmp/
+*.tsbuildinfo
+
+# Env & OS
+.env
+.env.local
+.env*.local
+.DS_Store
+*.log
+
+# Vercel (project link + pulled env files)
+.vercel/

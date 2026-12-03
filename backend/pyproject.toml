@@ -1,0 +1,26 @@
+[project]
+name = "weather-truck-routing-backend"
+version = "1.0.0"
+requires-python = ">=3.12"
+# Runtime dependencies (Vercel installs from here). requirements.txt mirrors these
+# plus the test tools for local setup and Render.
+dependencies = [
+    "Django>=5.2,<5.3",
+    "djangorestframework>=3.16,<3.17",
+    "django-cors-headers>=4.7,<5",
+    "httpx>=0.28,<0.29",
+    "whitenoise>=6.9,<7",
+    "gunicorn>=23,<24",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9",
+    "pytest-django>=4.11,<5",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+testpaths = ["routing/tests"]
+addopts = "-q"
